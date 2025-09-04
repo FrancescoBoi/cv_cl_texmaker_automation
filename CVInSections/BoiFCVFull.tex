@@ -1,0 +1,195 @@
+% (c) 2002 Matthew Boedicker <mboedick@mboedick.org> (original author) http://mboedick.org
+% (c) 2003-2007 David J. Grant <davidgrant-at-gmail.com> http://www.davidgrant.ca
+% (c) 2008 Nathaniel Johnston <nathaniel@nathanieljohnston.com> http://www.nathanieljohnston.com
+%
+% (c) 2012 Scott Clark <sc932@cornell.edu> cam.cornell.edu/~sc932
+%
+%This work is licensed under the Creative Commons Attribution-Noncommercial-Share Alike 2.5 License. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/2.5/ or send a letter to Creative Commons, 543 Howard Street, 5th Floor, San Francisco, California, 94105, USA.
+
+\documentclass[letterpaper,11pt]{article}
+\newlength{\outerbordwidth}
+\pagestyle{empty}
+\raggedbottom
+\raggedright
+\usepackage[svgnames]{xcolor}
+\usepackage{framed}
+\usepackage{tocloft}
+\usepackage{makecell, tabularx}
+\usepackage{multicol}
+\usepackage[]{hyperref}
+\usepackage[explicit]{titlesec}
+\usepackage{natbib}
+\usepackage{bibentry}
+\usepackage[british]{babel}
+\usepackage{hyphenat}
+\usepackage{ragged2e}
+\usepackage[normalem]{ulem}
+\usepackage{wasysym} %\phone
+\usepackage{fontawesome} % \faphone
+\usepackage{marvosym} % email, letter
+%-----------------------------------------------------------
+%Edit these values as you see fit
+
+\setlength{\outerbordwidth}{3pt}  % Width of border outside of title bars
+\definecolor{shadecolor}{gray}{0.75}  % Outer background color of title bars (0 = black, 1 = white)
+\definecolor{shadecolorB}{gray}{0.93}  % Inner background color of title bars
+
+
+%-----------------------------------------------------------
+%Margin setup
+
+\setlength{\evensidemargin}{-0.25in}
+\setlength{\headheight}{0in}
+\setlength{\headsep}{0in}
+\setlength{\oddsidemargin}{-0.25in}
+\setlength{\paperheight}{11in}
+\setlength{\paperwidth}{8.5in}
+\setlength{\tabcolsep}{0in}
+\setlength\columnsep{50pt}
+\setlength{\textheight}{9.5in}
+\setlength{\textwidth}{7in}
+\setlength{\topmargin}{-0.3in}
+\setlength{\topskip}{0in}
+\setlength{\voffset}{0.1in}
+
+
+%-----------------------------------------------------------
+%Custom commands
+\input{sections/Commands.tex}
+
+%-----------------------------------------------------------
+\titleformat{\section}[block]{}{}{0pt}{\resheading{#1}}{}
+\titlespacing*{\section}{0pt}{6pt}{3pt}
+
+\titleformat{\subsection}[block]{}{}{0pt}{\ressubheading{#1}{#1}}{}
+\titlespacing*{\subsection}{0pt}{6pt}{3pt}
+
+\newenvironment{absolutelynopagebreak}
+  {\par\nobreak\vfil\penalty0\vfilneg
+   \vtop\bgroup}
+  {\par\xdef\tpd{\the\prevdepth}\egroup
+   \prevdepth=\tpd}
+
+%\newcommand\bulletAtEndSectionSpace{\vspace{-5mm}}
+%\newcommand\bulletAtBeginningSectionSpace{\vspace{-5mm}}
+
+\hypersetup{
+    colorlinks=true,     
+    urlcolor=blue,
+    }
+
+\begin{document}
+\bibliographystyle{abbrv}
+\nobibliography{cv}
+
+\begin{tabularx}{\textwidth}{l@{\extracolsep{\fill}}r}
+\textbf{\Huge Francesco Boi} \\
+\Letter \href{boi.francesco@gmail.com}{boi.francesco@gmail.com}  & \faPhone +39 338 759 60 58 \\
+\faLink\href{https://github.com/FrancescoBoi}{https://github.com/FrancescoBoi} & \faLink \href{https://www.linkedin.com/in/fboi}{https://www.linkedin.com/in/fboi}
+\end{tabularx}
+\vspace{-3mm}
+
+\begin{justify}
+An enthusiastic, fast-learning engineer with a problem solving attitude, excellent mathematical skills and a passion for machine learning, I am always looking forward to developing new skills and solve new challenges.
+\end{justify}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%END PRESENTATION%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\vspace{-1mm}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%AREAS OF INTEREST%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%\sectionInterspace
+\input{sections/AreasOfInterestNoEmbeddedNoAutomation}
+%\end{absolutelynopagebreak}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%END AREAS OF INTEREST%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\sectionInterspace
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%PROFESSIONAL EXPERIENCE%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\input{sections/ProfessionalExperiencesLinkalab1YearLuxofDataOrchestration}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\sectionInterspace
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%EDUCATION%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\input{sections/Education.tex}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%END EDUCATION%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\sectionInterspace
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%BEGIN TRAINING AND COURSES%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\input{sections/TrainingAndCourses}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%END TRAINING AND COURSES%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\sectionInterspace
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%TECHNICAL SKILLS%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\input{sections/TechnicalSkillsAndCompetencesPython}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%END TECHNICAL SKILLS%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\sectionInterspace
+\vspace{-2mm}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%PUBBLICATIONS%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\input{sections/Publications.tex}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%END PUBBLICATIONS%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\sectionInterspace
+\vspace{-1mm}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%LANGUAGES%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\input{sections/Languages.tex}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%END LANGUAGES%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\sectionInterspace
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%LINKS%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%\input{Links.tex}
+\end{document}
+%\end{multicols}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%END LINKS%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%HOBBIES%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%\sectionInterspace
+%\section{Personal interests}
+%\sectionTitleSpace
+%\multiColSpace
+%\begin{multicols}{2}
+%    \begin{itemize}
+%      \itemSeparator
+%	   \item Cinema: sci-fi, fantasy, crime, thriller 
+%       \item Reading: sci-fi novels, satire novels, science magazines	   
+%        \item Listening to music: hip-hop, italian singer-songwriters
+%        \item Sports: swimming, running, diving, kitesurf
+%    \end{itemize}
+%\end{multicols}
+
+

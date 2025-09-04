@@ -1,0 +1,49 @@
+\newcommand{\resitem}[1]{\item #1 \vspace{-2pt}}
+\newcommand{\resheading}[1]{\vspace{8pt}
+  \parbox{\textwidth}{\setlength{\FrameSep}{\outerbordwidth}
+    \begin{shaded}
+\setlength{\fboxsep}{0pt}\framebox[\textwidth][l]{\setlength{\fboxsep}{1pt}\fcolorbox{shadecolorB}{shadecolorB}{\textbf{\sffamily{\mbox{~}\makebox[6.835in][l]{\large #1} \vphantom{p\^{E}}}}}}
+    \end{shaded}
+  }\vspace{-1pt}
+}
+
+\newcommand{\ressubheading}[4]{
+\begin{tabularx}{\linewidth}{l@{\cftdotfill{\cftsecdotsep}\extracolsep{\fill}}r}
+		\textbf{#1} & #2 \\
+		\setlength{\parindent}{4ex}\indent\textit{#3} & \textit{#4} \\
+\end{tabularx}\vspace{2pt}}
+
+\newcommand{\ressubheadingThesis}[5]{
+\begin{tabularx}{\linewidth}{l@{\cftdotfill{\cftsecdotsep}\extracolsep{\fill}}r}
+		\textbf{#1} & #2 \\
+		\setlength{\parindent}{4ex}\indent \textit{#3} & \textit{#4} \\
+		\multicolumn{2}{p{\dimexpr\linewidth-2\tabcolsep-2\arrayrulewidth}}{\setlength{\parindent}{4ex}\indent \textbf{Thesis}: {#5}}\\
+\end{tabularx}\vspace{2pt}}
+
+\newcommand{\ressubheadingOnlineCertificateListElement}[3]{
+\setlength{\parindent}{4ex}\indent \href{#1}{\textit{\underline{#2}}} & \textit{#3}\vspace{2pt}}
+
+\newcommand{\ressubheadingNoLinkElement}[2]{
+\setlength{\parindent}{4ex}\indent {\textit{#1}} & \textit{#2}\vspace{2pt}}
+
+\newcommand{\ressubheadingSingleCourse}[5]{
+\begin{tabularx}{\linewidth}{l@{\cftdotfill{\cftsecdotsep}\extracolsep{\fill}}r}
+		\textbf{#1} & {#2} \\
+\setlength{\parindent}{4ex}\indent \href{#3}{\textit{\underline{#4}}} & \textit{#5}\\
+\end{tabularx}
+\vspace{2pt}}
+
+\newcommand{\ressubheadingSingleCourseNoLInk}[4]{
+\begin{tabularx}{\linewidth}{l@{\cftdotfill{\cftsecdotsep}\extracolsep{\fill}}r}
+		\textbf{#1} & {#2} \\
+\setlength{\parindent}{4ex}\indent \textit{#3} & \textit{#4}\\
+\end{tabularx}
+\vspace{2pt}}
+
+%Spacing commands
+\newcommand\sectionInterspace{\vspace{-6mm}}
+\newcommand\sectionTitleSpace{\vspace{-9mm}}
+\newcommand\multiColSpace{\vspace{-2mm}}
+\newcommand\itemSeparator{\itemsep-1.5mm}
+\newcommand\itemSeparatorProfessionalExperience{\itemsep-0.5mm}
+\newcommand\ExperienceSeparator{\vspace{-0.5mm}}
