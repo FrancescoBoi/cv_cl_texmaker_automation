@@ -1,0 +1,78 @@
+\documentclass[10pt]{article} %Sets the default text size to 11pt and class to article.
+
+\usepackage{fix-cm}
+\usepackage{lipsum}
+\usepackage[]{hyperref}
+\usepackage[svgnames]{xcolor}
+\usepackage{framed}
+\usepackage{tocloft}
+\usepackage{makecell, tabularx}
+\usepackage{multicol}
+\usepackage[explicit]{titlesec}
+\usepackage{natbib}
+\usepackage{bibentry}
+\usepackage[british]{babel}
+\usepackage{hyphenat}
+\usepackage{ragged2e}
+\usepackage[normalem]{ulem}
+\usepackage{wasysym} %\phone
+\usepackage{fontawesome} % \faphone
+\usepackage{marvosym} % email, letter
+\newcommand{\drawline}{
+	\vspace{.75mm}
+	\hrule
+	\vspace{2mm}
+}
+
+\pagenumbering{gobble}
+\pagenumbering{gobble}
+%Dimensions--------------------------------------------
+\textwidth=165mm
+\textheight=245mm
+\voffset 0mm
+\hoffset -20mm
+
+\hypersetup{
+    colorlinks=true,     
+    urlcolor=blue,
+    }
+
+\begin{document}
+\fontsize{50}{50} \selectfont
+\noindent
+Francesco Boi
+\fontsize{30}{30}\selectfont
+\drawline
+\normalsize
+\noindent
+\begin{tabularx}{\textwidth}{l@ {\extracolsep{\fill}}l}
+\Letter \href{boi.francesco@gmail.com}{boi.francesco@gmail.com}  & \faPhone +39 338 759 60 58
+\end{tabularx}
+\normalsize
+
+\vspace{4mm}
+\noindent
+\input{sections/IntroML}
+
+\vspace{2mm}
+\input{sections/Industries.tex}
+
+\vspace{2mm}
+\input{sections/CRS4AndData.tex}
+
+\vspace{2mm}
+\input{sections/LinkalabDataEng}
+
+\vspace{2mm} %My expertise aligns closely with ...
+\input{sections/ConclusionML.tex}
+
+\vspace{2mm}
+\noindent I look forward to hearing from you.
+
+\vspace{2mm}
+\noindent Yours faithfully,
+\vspace{1mm}
+
+\noindent Francesco Boi
+\end{document}
+
